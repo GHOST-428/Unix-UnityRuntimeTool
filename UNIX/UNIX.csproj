@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk"> 
+  <PropertyGroup> 
+    <TargetFramework>net6.0</TargetFramework> 
+    <LangVersion>latest</LangVersion> 
+    <Nullable>disable</Nullable> 
+    <ImplicitUsings>disable</ImplicitUsings> 
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks> 
+    <OutputType>Library</OutputType> 
+    <AssemblyName>UNIX</AssemblyName> 
+    <RootNamespace>UNIX</RootNamespace> 
+  </PropertyGroup> 
+  <PropertyGroup> 
+    <MelonLoaderPath>$(MSBuildThisFileDirectory)libs</MelonLoaderPath> 
+  </PropertyGroup> 
+  <ItemGroup> 
+    <Reference Include="0Harmony"> 
+      <HintPath>$(MelonLoaderPath)\0Harmony.dll</HintPath> 
+      <Private>false</Private> 
+    </Reference> 
+    <Reference Include="Il2CppInterop.Runtime">
+      <HintPath>..\..\..\..\..\PROGRAMS\Steam\steamapps\common\Secret Neighbor\MelonLoader\net6\Il2CppInterop.Runtime.dll</HintPath>
+    </Reference> 
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>..\..\..\..\..\PROGRAMS\Steam\steamapps\common\Secret Neighbor\MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll</HintPath>
+    </Reference> 
+    <Reference Include="MelonLoader">
+      <HintPath>..\..\..\..\..\PROGRAMS\Steam\steamapps\common\Secret Neighbor\MelonLoader\net6\MelonLoader.dll</HintPath>
+    </Reference> 
+    <Reference Include="UnityEngine">
+      <HintPath>..\..\..\..\..\PROGRAMS\Steam\steamapps\common\Secret Neighbor\MelonLoader\Il2CppAssemblies\UnityEngine.dll</HintPath>
+    </Reference> 
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\..\..\PROGRAMS\Steam\steamapps\common\Secret Neighbor\MelonLoader\Il2CppAssemblies\UnityEngine.CoreModule.dll</HintPath>
+    </Reference> 
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>..\..\..\..\..\PROGRAMS\Steam\steamapps\common\Secret Neighbor\MelonLoader\Il2CppAssemblies\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference> 
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>..\..\..\..\..\PROGRAMS\Steam\steamapps\common\Secret Neighbor\MelonLoader\Il2CppAssemblies\UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference> 
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\..\..\..\PROGRAMS\Steam\steamapps\common\Secret Neighbor\MelonLoader\Il2CppAssemblies\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference> 
+  </ItemGroup> 
+</Project> 
